@@ -542,10 +542,6 @@ html {
   <div class="home-about">
     <h2>A little about me</h2>
 
-<p class="job-market-note">
-  <strong>I am currently on the 2026–2027 academic job market.</strong>
-</p>
-
 <p>
   I am a PhD candidate in the 
   <a href="https://business.wisc.edu/faculty-research/risk-insurance/">
